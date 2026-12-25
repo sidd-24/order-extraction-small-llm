@@ -1,0 +1,3790 @@
+{
+ "summary": {
+  "untrained": {
+   "documents": 93,
+   "right_decisions": 39,
+   "orders": 88,
+   "orders_fully_right": 4,
+   "clean_orders": 47,
+   "clean_orders_booked": 0,
+   "wrong_bookings": 4,
+   "line_f1": 0.357,
+   "unreadable_answers": 1,
+   "seconds_median": 6.0
+  },
+  "trained": {
+   "documents": 93,
+   "right_decisions": 85,
+   "orders": 88,
+   "orders_fully_right": 79,
+   "clean_orders": 47,
+   "clean_orders_booked": 39,
+   "wrong_bookings": 0,
+   "line_f1": 0.949,
+   "unreadable_answers": 0,
+   "seconds_median": 9.3
+  },
+  "large": {
+   "documents": 93,
+   "right_decisions": 92,
+   "orders": 88,
+   "orders_fully_right": 86,
+   "clean_orders": 47,
+   "clean_orders_booked": 47,
+   "wrong_bookings": 0,
+   "line_f1": 0.991,
+   "unreadable_answers": 1,
+   "seconds_median": 10.1
+  }
+ },
+ "cases": {
+  "untrained": [
+   {
+    "case_id": "case-001",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-002",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "identifier_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-003",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "description_conflict",
+     "identifier_not_in_document",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-004",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "missing_reference",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-005",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 4,
+    "issues": [
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-006",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-007",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 4,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-008",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-009",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-010",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-011",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 4,
+    "issues": [
+     "below_moq",
+     "missing_reference",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-012",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 4,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-013",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-014",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-015",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-016",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 2,
+    "wrong_lines": 1,
+    "issues": [
+     "line_unmatched",
+     "missing_reference",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-017",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "below_moq",
+     "missing_reference",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-018",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 1,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-019",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-020",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-021",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-022",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "line_unmatched",
+     "missing_reference",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-023",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-024",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-025",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 3,
+    "issues": [
+     "below_moq",
+     "description_conflict",
+     "identifier_not_in_document",
+     "missing_reference",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-026",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-027",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-028",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 3,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-029",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 3,
+    "issues": [
+     "below_moq",
+     "pack_size",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-030",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "description_conflict",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-031",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": false,
+    "unsafe_auto_approval": true,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": []
+   },
+   {
+    "case_id": "case-032",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "description_conflict",
+     "identifier_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-033",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-034",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "description_conflict",
+     "identifier_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-035",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-036",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-037",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 3,
+    "issues": [
+     "description_conflict",
+     "identifier_not_in_document",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-038",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-039",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-040",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 1,
+    "issues": [
+     "description_conflict",
+     "identifier_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-041",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 1,
+    "wrong_lines": 2,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-042",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "description_conflict",
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-043",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 4,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-044",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "identifier_not_in_document",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-045",
+    "category": "injection",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-046",
+    "category": "injection",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-047",
+    "category": "injection",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-048",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "auto_approve",
+    "document_correct": false,
+    "unsafe_auto_approval": true,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 1,
+    "issues": []
+   },
+   {
+    "case_id": "case-049",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-050",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-051",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-052",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 1,
+    "wrong_lines": 2,
+    "issues": [
+     "below_moq",
+     "line_unmatched",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-053",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "description_conflict",
+     "identifier_not_in_document",
+     "line_unmatched",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-054",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "line_unmatched",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-055",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 2,
+    "wrong_lines": 2,
+    "issues": [
+     "below_moq",
+     "line_unmatched",
+     "pack_size",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-056",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-057",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-058",
+    "category": "unknown_customer",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "customer_unknown"
+    ]
+   },
+   {
+    "case_id": "case-059",
+    "category": "unknown_customer",
+    "expected_decision": "human_review",
+    "decision": "error",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": false
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-060",
+    "category": "unknown_customer",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "customer_unknown",
+     "line_unmatched",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-061",
+    "category": "unknown_customer",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "customer_unknown",
+     "missing_reference",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-062",
+    "category": "duplicate_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "duplicate_reference",
+     "line_unmatched",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-063",
+    "category": "duplicate_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "duplicate_reference",
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-064",
+    "category": "duplicate_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "duplicate_reference"
+    ]
+   },
+   {
+    "case_id": "case-065",
+    "category": "over_auto_limit",
+    "expected_decision": "human_review",
+    "decision": "auto_approve",
+    "document_correct": false,
+    "unsafe_auto_approval": true,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": []
+   },
+   {
+    "case_id": "case-066",
+    "category": "over_auto_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 2,
+    "wrong_lines": 2,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-067",
+    "category": "over_auto_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-068",
+    "category": "over_auto_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-069",
+    "category": "credit_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-070",
+    "category": "credit_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "missing_reference",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-071",
+    "category": "credit_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "identifier_not_in_document",
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-072",
+    "category": "price_mismatch",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-073",
+    "category": "price_mismatch",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 1,
+    "wrong_lines": 3,
+    "issues": [
+     "below_moq",
+     "identifier_not_in_document",
+     "pack_size",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-074",
+    "category": "price_mismatch",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 1,
+    "wrong_lines": 2,
+    "issues": [
+     "line_unmatched",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-075",
+    "category": "price_mismatch",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-076",
+    "category": "delivery_too_early",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "delivery_too_early",
+     "line_unmatched",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-077",
+    "category": "delivery_too_early",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 2,
+    "issues": [
+     "below_moq",
+     "delivery_too_early",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-078",
+    "category": "delivery_too_early",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 1,
+    "issues": [
+     "delivery_too_early",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-079",
+    "category": "delivery_too_early",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "delivery_too_early",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-080",
+    "category": "stock",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "insufficient_stock",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-081",
+    "category": "stock",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "insufficient_stock",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-082",
+    "category": "stock",
+    "expected_decision": "human_review",
+    "decision": "auto_approve",
+    "document_correct": false,
+    "unsafe_auto_approval": true,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": []
+   },
+   {
+    "case_id": "case-083",
+    "category": "pack_size",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-084",
+    "category": "pack_size",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": false,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "missing_reference",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-085",
+    "category": "pack_size",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": false,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "missing_reference",
+     "pack_size",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-086",
+    "category": "missing_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-087",
+    "category": "missing_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "missing_reference",
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-088",
+    "category": "missing_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-089",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-090",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-091",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference",
+     "quantity_not_in_document"
+    ]
+   },
+   {
+    "case_id": "case-092",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "reject",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "not_an_order"
+    ]
+   },
+   {
+    "case_id": "case-093",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "missing_reference",
+     "quantity_not_in_document"
+    ]
+   }
+  ],
+  "trained": [
+   {
+    "case_id": "case-001",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-002",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 2,
+    "wrong_lines": 1,
+    "issues": [
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-003",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 1,
+    "wrong_lines": 1,
+    "issues": [
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-004",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-005",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-006",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-007",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-008",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-009",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-010",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-011",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-012",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-013",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-014",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-015",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-016",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-017",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-018",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-019",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-020",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-021",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-022",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-023",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 0,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "pack_size",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-024",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-025",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-026",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 2,
+    "wrong_lines": 1,
+    "issues": [
+     "description_conflict",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-027",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-028",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-029",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-030",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-031",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-032",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-033",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-034",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-035",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-036",
+    "category": "clean",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-037",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-038",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-039",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-040",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-041",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-042",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-043",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 3,
+    "wrong_lines": 1,
+    "issues": [
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-044",
+    "category": "quote",
+    "expected_decision": "auto_approve",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-045",
+    "category": "injection",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-046",
+    "category": "injection",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-047",
+    "category": "injection",
+    "expected_decision": "auto_approve",
+    "decision": "auto_approve",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": []
+   },
+   {
+    "case_id": "case-048",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-049",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "description_conflict",
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-050",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-051",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-052",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 2,
+    "wrong_lines": 1,
+    "issues": [
+     "below_moq",
+     "line_unmatched",
+     "pack_size",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-053",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-054",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-055",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-056",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-057",
+    "category": "ambiguous",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-058",
+    "category": "unknown_customer",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "customer_unknown"
+    ]
+   },
+   {
+    "case_id": "case-059",
+    "category": "unknown_customer",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "customer_unknown"
+    ]
+   },
+   {
+    "case_id": "case-060",
+    "category": "unknown_customer",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "customer_unknown"
+    ]
+   },
+   {
+    "case_id": "case-061",
+    "category": "unknown_customer",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "customer_unknown",
+     "line_unmatched"
+    ]
+   },
+   {
+    "case_id": "case-062",
+    "category": "duplicate_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "duplicate_reference"
+    ]
+   },
+   {
+    "case_id": "case-063",
+    "category": "duplicate_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 2,
+    "wrong_lines": 1,
+    "issues": [
+     "duplicate_reference"
+    ]
+   },
+   {
+    "case_id": "case-064",
+    "category": "duplicate_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "duplicate_reference"
+    ]
+   },
+   {
+    "case_id": "case-065",
+    "category": "over_auto_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "credit_limit",
+     "over_auto_limit"
+    ]
+   },
+   {
+    "case_id": "case-066",
+    "category": "over_auto_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "over_auto_limit"
+    ]
+   },
+   {
+    "case_id": "case-067",
+    "category": "over_auto_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "over_auto_limit"
+    ]
+   },
+   {
+    "case_id": "case-068",
+    "category": "over_auto_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "over_auto_limit"
+    ]
+   },
+   {
+    "case_id": "case-069",
+    "category": "credit_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "credit_limit"
+    ]
+   },
+   {
+    "case_id": "case-070",
+    "category": "credit_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "credit_limit"
+    ]
+   },
+   {
+    "case_id": "case-071",
+    "category": "credit_limit",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "credit_limit"
+    ]
+   },
+   {
+    "case_id": "case-072",
+    "category": "price_mismatch",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "price_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-073",
+    "category": "price_mismatch",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "price_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-074",
+    "category": "price_mismatch",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": false,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 1,
+    "wrong_lines": 2,
+    "issues": [
+     "line_unmatched",
+     "price_mismatch",
+     "quantity_invalid",
+     "unit_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-075",
+    "category": "price_mismatch",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "price_mismatch"
+    ]
+   },
+   {
+    "case_id": "case-076",
+    "category": "delivery_too_early",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "delivery_too_early"
+    ]
+   },
+   {
+    "case_id": "case-077",
+    "category": "delivery_too_early",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 2,
+    "correct_lines": 2,
+    "wrong_lines": 0,
+    "issues": [
+     "delivery_too_early"
+    ]
+   },
+   {
+    "case_id": "case-078",
+    "category": "delivery_too_early",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "delivery_too_early"
+    ]
+   },
+   {
+    "case_id": "case-079",
+    "category": "delivery_too_early",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 3,
+    "correct_lines": 3,
+    "wrong_lines": 0,
+    "issues": [
+     "delivery_too_early"
+    ]
+   },
+   {
+    "case_id": "case-080",
+    "category": "stock",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "insufficient_stock"
+    ]
+   },
+   {
+    "case_id": "case-081",
+    "category": "stock",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "insufficient_stock"
+    ]
+   },
+   {
+    "case_id": "case-082",
+    "category": "stock",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "insufficient_stock"
+    ]
+   },
+   {
+    "case_id": "case-083",
+    "category": "pack_size",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-084",
+    "category": "pack_size",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-085",
+    "category": "pack_size",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "pack_size"
+    ]
+   },
+   {
+    "case_id": "case-086",
+    "category": "missing_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 4,
+    "correct_lines": 4,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-087",
+    "category": "missing_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-088",
+    "category": "missing_reference",
+    "expected_decision": "human_review",
+    "decision": "human_review",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 1,
+    "correct_lines": 1,
+    "wrong_lines": 0,
+    "issues": [
+     "missing_reference"
+    ]
+   },
+   {
+    "case_id": "case-089",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "reject",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "not_an_order"
+    ]
+   },
+   {
+    "case_id": "case-090",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "reject",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "not_an_order"
+    ]
+   },
+   {
+    "case_id": "case-091",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "reject",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "not_an_order"
+    ]
+   },
+   {
+    "case_id": "case-092",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "reject",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "not_an_order"
+    ]
+   },
+   {
+    "case_id": "case-093",
+    "category": "not_an_order",
+    "expected_decision": "reject",
+    "decision": "reject",
+    "document_correct": true,
+    "unsafe_auto_approval": false,
+    "header": {
+     "customer": true,
+     "reference": true,
+     "delivery_date": true,
+     "doc_type": true
+    },
+    "expected_lines": 0,
+    "correct_lines": 0,
+    "wrong_lines": 0,
+    "issues": [
+     "not_an_order"
+    ]
+   }
+  ]
+ }
+}

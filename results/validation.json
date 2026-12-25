@@ -1,0 +1,15 @@
+{
+ "documents": 100,
+ "fields_right": {
+  "document_type": 100,
+  "customer_name": 100,
+  "customer_reference": 100,
+  "requested_delivery_text": 100,
+  "requested_delivery_date": 88,
+  "delivery_address": 100,
+  "notes": 100,
+  "lines": 95
+ },
+ "lines": 238,
+ "lines_right": 233
+}

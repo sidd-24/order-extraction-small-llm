@@ -1,0 +1,33 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: order-extraction-small-llm
+      - uses: actions/checkout@v7
+        with:
+          repository: sidd-24/order-to-erp-agent
+          ref: 59d690bc60ea276d80a8fb61189bc6b1d5b99eea   # the version the results were scored with
+          path: order-to-erp-agent
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: order-to-erp-agent/requirements.txt
+      # No GPU and no model needed: the answers of the model are saved in results/
+      - run: pip install -r order-to-erp-agent/requirements.txt
+      - run: python -m pytest -q
+        working-directory: order-extraction-small-llm
+      - name: Score the saved answers again and compare with the published results
+        working-directory: order-extraction-small-llm
+        run: |
+          python score.py
+          git diff --exit-code results/

@@ -1,0 +1,31 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "documents": 2000,
+  "epochs": 3,
+  "batch_size": 4,
+  "learning_rate": 0.0002,
+  "trained_parameters": 10092544,
+  "all_parameters": 606142464,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "validation_loss_before": 0.2679,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.0189,
+      "validation_loss": 0.0049
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0045,
+      "validation_loss": 0.0037
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0025,
+      "validation_loss": 0.0027
+    }
+  ],
+  "kept_epoch": 3,
+  "minutes": 28.9,
+  "gpu_memory_gb": 7.2
+}
